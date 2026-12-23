@@ -156,7 +156,7 @@ private fun CompassFace(qiblaDirection: Double?, deviceHeading: Float, modifier:
                     color = UiiBlue, start = center, end = neck,
                     strokeWidth = 6.dp.toPx(), cap = StrokeCap.Round
                 )
-                // Triangle arrowhead: the base is perpendicular to the shaft.
+
                 val rad = Math.toRadians(qiblaDirection - 90.0)
                 val half = 11.dp.toPx()
                 val dx = (-sin(rad)).toFloat() * half
